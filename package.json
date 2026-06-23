@@ -301,7 +301,7 @@
     "typescript": "5.3.3",
     "vite": "7.2.4",
     "vite-plugin-svgr": "4.5.0",
-    "ws": "^8.18.3"
+    "ws": "^8.21.0"
   },
   "optionalDependencies": {
     "@nx/nx-darwin-arm64": "18.0.7",
